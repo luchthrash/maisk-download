@@ -1,0 +1,431 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 2577 >>
+stream
+BT /F2 18 Tf 54 786 Td (mAIsk User Manual) Tj ET
+BT /F1 11 Tf 54 754 Td (Version: 1.0) Tj ET
+BT /F2 13 Tf 54 730 Td (1. What mAIsk does) Tj ET
+BT /F1 11 Tf 54 704 Td (mAIsk helps you remove sensitive values from text before sending that text) Tj ET
+BT /F1 11 Tf 54 688 Td (to an AI assistant, then restore the original values afterward. The app) Tj ET
+BT /F1 11 Tf 54 672 Td (keeps the masking logic local and works with two main approaches:) Tj ET
+BT /F1 11 Tf 54 648 Td (- Placeholders: sensitive values are replaced with structured tokens.) Tj ET
+BT /F1 11 Tf 54 632 Td (- Dummy data: sensitive values are replaced with realistic stand-in values.) Tj ET
+BT /F1 11 Tf 54 608 Td (The app is designed around a simple two-pane workflow:) Tj ET
+BT /F1 11 Tf 54 584 Td (- Working Text pane on the left: paste or type the source text you want to) Tj ET
+BT /F1 11 Tf 54 568 Td (sanitize.) Tj ET
+BT /F1 11 Tf 54 552 Td (- AI Assistant Output pane on the right: paste the AI-generated reply and) Tj ET
+BT /F1 11 Tf 54 536 Td (restore original values when needed.) Tj ET
+BT /F2 13 Tf 54 512 Td (2. Editions and limits) Tj ET
+BT /F2 11 Tf 54 486 Td (Community edition) Tj ET
+BT /F1 11 Tf 54 462 Td (Community mode is intended for evaluation and light use.) Tj ET
+BT /F1 11 Tf 54 438 Td (- Up to 10 active placeholders per tab.) Tj ET
+BT /F1 11 Tf 54 422 Td (- Up to 25 tabs in a session.) Tj ET
+BT /F1 11 Tf 54 406 Td (- Dummy data substitution is disabled.) Tj ET
+BT /F1 11 Tf 54 390 Td (- Session save and reload are disabled.) Tj ET
+BT /F1 11 Tf 54 374 Td (- Custom categories are disabled.) Tj ET
+BT /F1 11 Tf 54 350 Td (If a tab already contains 10 active placeholders, further masking operations) Tj ET
+BT /F1 11 Tf 54 334 Td (in that tab are blocked until you unmask or clear the text.) Tj ET
+BT /F2 11 Tf 54 310 Td (Pro edition) Tj ET
+BT /F1 11 Tf 54 286 Td (Pro mode removes the community restrictions and enables:) Tj ET
+BT /F1 11 Tf 54 262 Td (- Unlimited masking per tab.) Tj ET
+BT /F1 11 Tf 54 246 Td (- Dummy data masking.) Tj ET
+BT /F1 11 Tf 54 230 Td (- Session save and reload.) Tj ET
+BT /F1 11 Tf 54 214 Td (- Custom categories.) Tj ET
+BT /F1 11 Tf 54 198 Td (- Pro activation through a JSON license file.) Tj ET
+BT /F1 11 Tf 54 174 Td (When Pro is active, the main window title also shows the licensed email) Tj ET
+BT /F1 11 Tf 54 158 Td (address.) Tj ET
+BT /F2 13 Tf 54 134 Td (3. Main window layout) Tj ET
+BT /F2 11 Tf 54 108 Td (Working Text pane) Tj ET
+BT /F1 11 Tf 54 84 Td (This is the main authoring area. Use it to:) Tj ET
+BT /F1 9 Tf 501 38 Td (Page 1) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Length 2614 >>
+stream
+BT /F1 11 Tf 54 786 Td (- Paste source text.) Tj ET
+BT /F1 11 Tf 54 770 Td (- Run automatic masking.) Tj ET
+BT /F1 11 Tf 54 754 Td (- Add manual masking.) Tj ET
+BT /F1 11 Tf 54 738 Td (- Review assisted masking suggestions.) Tj ET
+BT /F1 11 Tf 54 722 Td (- Copy masked content for external AI use.) Tj ET
+BT /F1 11 Tf 54 706 Td (- Unmask content again when required.) Tj ET
+BT /F1 11 Tf 54 682 Td (The subtitle under the pane shows the current masking mode:) Tj ET
+BT /F1 11 Tf 54 658 Td (- Placeholders) Tj ET
+BT /F1 11 Tf 54 642 Td (- Dummy data) Tj ET
+BT /F2 11 Tf 54 618 Td (AI Assistant Output pane) Tj ET
+BT /F1 11 Tf 54 594 Td (This pane is used after you have already masked the source content.) Tj ET
+BT /F1 11 Tf 54 570 Td (- Paste the AI assistant response here.) Tj ET
+BT /F1 11 Tf 54 554 Td (- Restore original values using the active mappings.) Tj ET
+BT /F1 11 Tf 54 538 Td (- Copy the restored result if needed.) Tj ET
+BT /F1 11 Tf 54 522 Td (- Clear the pane independently from the left pane.) Tj ET
+BT /F2 13 Tf 54 498 Td (4. High-level workflow) Tj ET
+BT /F2 11 Tf 54 472 Td (Basic placeholder workflow) Tj ET
+BT /F1 11 Tf 54 448 Td (1. Paste the original text into Working Text.) Tj ET
+BT /F1 11 Tf 54 432 Td (2. Click Auto Mask to detect structured sensitive values automatically.) Tj ET
+BT /F1 11 Tf 54 416 Td (3. Add anything missing with Mask as or Find and mask.) Tj ET
+BT /F1 11 Tf 54 400 Td (4. Copy the masked text and paste it into your favourite AI assistant.) Tj ET
+BT /F1 11 Tf 54 384 Td (5. Paste the AI response into the output pane.) Tj ET
+BT /F1 11 Tf 54 368 Td (6. Click Restore to bring original values back.) Tj ET
+BT /F2 11 Tf 54 344 Td (Assisted review workflow) Tj ET
+BT /F1 11 Tf 54 320 Td (Use Assisted Masking when the text contains names, companies, cities,) Tj ET
+BT /F1 11 Tf 54 304 Td (addresses, or other items that may require confirmation instead of strict) Tj ET
+BT /F1 11 Tf 54 288 Td (regex detection.) Tj ET
+BT /F2 11 Tf 54 264 Td (Dummy data workflow) Tj ET
+BT /F1 11 Tf 54 240 Td (In Pro mode, you can choose Dummy Data as masking mode.) Tj ET
+BT /F1 11 Tf 54 216 Td (- Built-in dummy data is the default dummy source.) Tj ET
+BT /F1 11 Tf 54 200 Td (- If custom dummy data is selected but no user values are available, built-) Tj ET
+BT /F1 11 Tf 54 184 Td (in values are used automatically.) Tj ET
+BT /F2 13 Tf 54 160 Td (5. Left pane actions) Tj ET
+BT /F2 11 Tf 54 134 Td (Auto Mask) Tj ET
+BT /F1 11 Tf 54 110 Td (Masks automatically detectable categories such as:) Tj ET
+BT /F1 11 Tf 54 86 Td (- Email addresses) Tj ET
+BT /F1 9 Tf 501 38 Td (Page 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Length 2195 >>
+stream
+BT /F1 11 Tf 54 786 Td (- IPv4 and IPv6 addresses) Tj ET
+BT /F1 11 Tf 54 770 Td (- URLs) Tj ET
+BT /F1 11 Tf 54 754 Td (- DNS names) Tj ET
+BT /F1 11 Tf 54 738 Td (- Phone numbers) Tj ET
+BT /F1 11 Tf 54 722 Td (- MAC addresses) Tj ET
+BT /F1 11 Tf 54 706 Td (- UUIDs) Tj ET
+BT /F1 11 Tf 54 690 Td (- JWTs) Tj ET
+BT /F1 11 Tf 54 674 Td (- Credit card numbers) Tj ET
+BT /F1 11 Tf 54 658 Td (- Private keys) Tj ET
+BT /F1 11 Tf 54 642 Td (- API keys) Tj ET
+BT /F1 11 Tf 54 626 Td (- Filesystem paths) Tj ET
+BT /F1 11 Tf 54 610 Td (- CIDR ranges) Tj ET
+BT /F1 11 Tf 54 594 Td (- Other built-in categories supported by the current ruleset) Tj ET
+BT /F1 11 Tf 54 570 Td (If nothing maskable is found, the app tells you explicitly.) Tj ET
+BT /F2 11 Tf 54 546 Td (Assisted Masking) Tj ET
+BT /F1 11 Tf 54 522 Td (Opens a review dialog with suggested entities that may need human) Tj ET
+BT /F1 11 Tf 54 506 Td (confirmation. This is useful for:) Tj ET
+BT /F1 11 Tf 54 482 Td (- Names) Tj ET
+BT /F1 11 Tf 54 466 Td (- Companies) Tj ET
+BT /F1 11 Tf 54 450 Td (- Addresses) Tj ET
+BT /F1 11 Tf 54 434 Td (- Cities) Tj ET
+BT /F2 11 Tf 54 410 Td (Mask as...) Tj ET
+BT /F1 11 Tf 54 386 Td (Manual masking for a selected piece of text.) Tj ET
+BT /F1 11 Tf 54 362 Td (- Select text in the left pane.) Tj ET
+BT /F1 11 Tf 54 346 Td (- Choose a category.) Tj ET
+BT /F1 11 Tf 54 330 Td (- Optionally apply the mask globally to every exact occurrence.) Tj ET
+BT /F2 11 Tf 54 306 Td (Find and mask) Tj ET
+BT /F1 11 Tf 54 282 Td (Finds a literal string in the working text and masks:) Tj ET
+BT /F1 11 Tf 54 258 Td (- Only the first occurrence) Tj ET
+BT /F1 11 Tf 54 242 Td (- Or all occurrences) Tj ET
+BT /F1 11 Tf 54 218 Td (It also supports creating a new category from that dialog.) Tj ET
+BT /F2 11 Tf 54 194 Td (Copy) Tj ET
+BT /F1 11 Tf 54 170 Td (Copies the currently visible left-pane content. If you are in dummy mode,) Tj ET
+BT /F1 11 Tf 54 154 Td (what you copy is the dummy-masked version currently shown on screen.) Tj ET
+BT /F2 11 Tf 54 130 Td (Unmask) Tj ET
+BT /F1 11 Tf 54 106 Td (Restores original values in the Working Text pane.) Tj ET
+BT /F2 11 Tf 54 82 Td (Clear) Tj ET
+BT /F1 9 Tf 501 38 Td (Page 3) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Length 2158 >>
+stream
+BT /F1 11 Tf 54 786 Td (Clears only the current left-pane text.) Tj ET
+BT /F2 11 Tf 54 762 Td (View Mappings) Tj ET
+BT /F1 11 Tf 54 738 Td (Shows the current session mapping table, including:) Tj ET
+BT /F1 11 Tf 54 714 Td (- Placeholder) Tj ET
+BT /F1 11 Tf 54 698 Td (- Category) Tj ET
+BT /F1 11 Tf 54 682 Td (- Shown token or dummy value) Tj ET
+BT /F1 11 Tf 54 666 Td (- Original value) Tj ET
+BT /F2 13 Tf 54 642 Td (6. Right pane actions) Tj ET
+BT /F2 11 Tf 54 616 Td (Paste) Tj ET
+BT /F1 11 Tf 54 592 Td (Pastes into the AI Assistant Output pane. If auto-restore after paste is) Tj ET
+BT /F1 11 Tf 54 576 Td (enabled, the app tries to restore immediately.) Tj ET
+BT /F2 11 Tf 54 552 Td (Restore) Tj ET
+BT /F1 11 Tf 54 528 Td (Replaces placeholders in the output pane with the original values from the) Tj ET
+BT /F1 11 Tf 54 512 Td (current session mappings.) Tj ET
+BT /F2 11 Tf 54 488 Td (Copy) Tj ET
+BT /F1 11 Tf 54 464 Td (Copies the current right-pane text.) Tj ET
+BT /F2 11 Tf 54 440 Td (Clear) Tj ET
+BT /F1 11 Tf 54 416 Td (Clears only the current output text.) Tj ET
+BT /F2 11 Tf 54 392 Td (Auto restore after paste) Tj ET
+BT /F1 11 Tf 54 368 Td (If enabled, pasting into the output pane triggers restore automatically when) Tj ET
+BT /F1 11 Tf 54 352 Td (mappings are available.) Tj ET
+BT /F2 11 Tf 54 328 Td (Auto copy when restoring) Tj ET
+BT /F1 11 Tf 54 304 Td (If enabled, restored output is copied automatically after a restore action.) Tj ET
+BT /F2 13 Tf 54 280 Td (7. Menus and settings) Tj ET
+BT /F2 11 Tf 54 254 Td (File menu) Tj ET
+BT /F1 11 Tf 54 230 Td (- New: starts a new session.) Tj ET
+BT /F1 11 Tf 54 214 Td (- Save: saves the current session state.) Tj ET
+BT /F1 11 Tf 54 198 Td (- Save as: saves the current session with a new file name.) Tj ET
+BT /F1 11 Tf 54 182 Td (- Load Session: opens a saved session.) Tj ET
+BT /F1 11 Tf 54 166 Td (- Quit: exits the application.) Tj ET
+BT /F1 11 Tf 54 142 Td (Session save and load are available only in Pro mode.) Tj ET
+BT /F2 11 Tf 54 118 Td (Tools menu) Tj ET
+BT /F1 11 Tf 54 94 Td (- View Mappings) Tj ET
+BT /F1 11 Tf 54 78 Td (- Mask as...) Tj ET
+BT /F1 9 Tf 501 38 Td (Page 4) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Length 2181 >>
+stream
+BT /F1 11 Tf 54 786 Td (- Find) Tj ET
+BT /F1 11 Tf 54 770 Td (- Find and mask) Tj ET
+BT /F1 11 Tf 54 754 Td (- Advanced menu) Tj ET
+BT /F2 11 Tf 54 730 Td (Advanced tools) Tj ET
+BT /F1 11 Tf 54 706 Td (- Clear Session Mapping: clears shared mappings across tabs.) Tj ET
+BT /F1 11 Tf 54 682 Td (This action is blocked if any tab still contains active masked text. You) Tj ET
+BT /F1 11 Tf 54 666 Td (must unmask or clear the affected text first.) Tj ET
+BT /F2 11 Tf 54 642 Td (Settings menu) Tj ET
+BT /F1 11 Tf 54 618 Td (#### Default masking mode) Tj ET
+BT /F1 11 Tf 54 594 Td (- Placeholders) Tj ET
+BT /F1 11 Tf 54 578 Td (- Dummy Data) Tj ET
+BT /F1 11 Tf 54 554 Td (#### Dummy data masking) Tj ET
+BT /F1 11 Tf 54 530 Td (- Use custom dummy data) Tj ET
+BT /F1 11 Tf 54 514 Td (- Default built-in data) Tj ET
+BT /F1 11 Tf 54 498 Td (- Edit custom dummy data) Tj ET
+BT /F1 11 Tf 54 474 Td (Built-in dummy data is the default dummy option.) Tj ET
+BT /F1 11 Tf 54 450 Td (#### Category management) Tj ET
+BT /F1 11 Tf 54 426 Td (- Edit categories) Tj ET
+BT /F1 11 Tf 54 402 Td (In Pro mode, newly created custom categories are seeded with built-in custom) Tj ET
+BT /F1 11 Tf 54 386 Td (dummy values using the pattern `<CATEGORY_NAME>-1` to `<CATEGORY_NAME>-15`.) Tj ET
+BT /F1 11 Tf 54 362 Td (#### Display options) Tj ET
+BT /F1 11 Tf 54 338 Td (- Display masking report) Tj ET
+BT /F1 11 Tf 54 322 Td (- Show application state info) Tj ET
+BT /F1 11 Tf 54 298 Td (#### Restore settings to default) Tj ET
+BT /F1 11 Tf 54 274 Td (Resets application preferences back to defaults.) Tj ET
+BT /F2 11 Tf 54 250 Td (Help menu) Tj ET
+BT /F1 11 Tf 54 226 Td (- About mAIsk) Tj ET
+BT /F1 11 Tf 54 210 Td (- Activate Pro...) Tj ET
+BT /F1 11 Tf 54 194 Td (- Updates) Tj ET
+BT /F1 11 Tf 54 178 Td (- Show Quick Tour) Tj ET
+BT /F1 11 Tf 54 162 Td (- Show Quick Help) Tj ET
+BT /F1 11 Tf 54 138 Td (#### Activate Pro) Tj ET
+BT /F1 11 Tf 54 114 Td (Pro activation uses a JSON license file. You browse to the file, the app) Tj ET
+BT /F1 11 Tf 54 98 Td (validates it, and Pro features are enabled if the license is valid.) Tj ET
+BT /F1 11 Tf 54 74 Td (#### Updates) Tj ET
+BT /F1 9 Tf 501 38 Td (Page 5) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Length 2581 >>
+stream
+BT /F1 11 Tf 54 778 Td (- Auto-check for updates on startup) Tj ET
+BT /F1 11 Tf 54 762 Td (- Check for updates now) Tj ET
+BT /F2 13 Tf 54 738 Td (8. Tabs, session behavior, and safety) Tj ET
+BT /F2 11 Tf 54 712 Td (Tabs) Tj ET
+BT /F1 11 Tf 54 688 Td (- Up to 25 tabs are allowed in one session.) Tj ET
+BT /F1 11 Tf 54 672 Td (- Each tab keeps its own working context.) Tj ET
+BT /F1 11 Tf 54 656 Td (- Community placeholder limits apply per tab.) Tj ET
+BT /F2 11 Tf 54 632 Td (Shared mappings) Tj ET
+BT /F1 11 Tf 54 608 Td (Mappings are shared within the session, but each tab can still have its own) Tj ET
+BT /F1 11 Tf 54 592 Td (active text state.) Tj ET
+BT /F2 11 Tf 54 568 Td (Placeholder-like pasted text) Tj ET
+BT /F1 11 Tf 54 544 Td (If pasted text looks like placeholders, the app warns you before pasting) Tj ET
+BT /F1 11 Tf 54 528 Td (into the left pane. These values are treated as normal text unless they are) Tj ET
+BT /F1 11 Tf 54 512 Td (real active mappings in the current context.) Tj ET
+BT /F2 11 Tf 54 488 Td (Text panel limits) Tj ET
+BT /F1 11 Tf 54 464 Td (- Soft warning near 2000 lines) Tj ET
+BT /F1 11 Tf 54 448 Td (- Hard paste block at 5000 lines) Tj ET
+BT /F2 13 Tf 54 424 Td (9. Practical tips) Tj ET
+BT /F1 11 Tf 54 398 Td (- Start with Auto Mask, then use Assisted Masking for people and) Tj ET
+BT /F1 11 Tf 54 382 Td (organizations.) Tj ET
+BT /F1 11 Tf 54 366 Td (- Use Find and mask for repeated literals that regex detection may miss.) Tj ET
+BT /F1 11 Tf 54 350 Td (- In Community mode, keep an eye on the 10-placeholder cap per tab.) Tj ET
+BT /F1 11 Tf 54 334 Td (- If restore is unavailable, check that the left pane has been masked first) Tj ET
+BT /F1 11 Tf 54 318 Td (and that mappings are still loaded.) Tj ET
+BT /F1 11 Tf 54 302 Td (- If dummy mode is enabled and custom dummy values run out, the app falls) Tj ET
+BT /F1 11 Tf 54 286 Td (back to built-in dummy data.) Tj ET
+BT /F2 13 Tf 54 262 Td (10. Practical examples) Tj ET
+BT /F2 11 Tf 54 236 Td (Example: placeholder workflow) Tj ET
+BT /F1 11 Tf 54 212 Td (Original text in Working Text:) Tj ET
+BT /F1 11 Tf 54 188 Td (`Contact Alice at alice@example.com from 203.0.113.10 before Friday.`) Tj ET
+BT /F1 11 Tf 54 164 Td (After Auto Mask:) Tj ET
+BT /F1 11 Tf 54 140 Td (`Contact [[mAIsk:NAME_001]] at [[mAIsk:EMAIL_001]] from [[mAIsk:IP_001]]) Tj ET
+BT /F1 11 Tf 54 124 Td (before Friday.`) Tj ET
+BT /F1 11 Tf 54 100 Td (You can now copy the masked text and send it to your AI assistant.) Tj ET
+BT /F2 11 Tf 54 76 Td (Example: dummy data workflow) Tj ET
+BT /F1 9 Tf 501 38 Td (Page 6) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Length 2486 >>
+stream
+BT /F1 11 Tf 54 778 Td (Original text:) Tj ET
+BT /F1 11 Tf 54 754 Td (`Customer Bob Rossi lives in Milan and uses bob.rossi@example.com`) Tj ET
+BT /F1 11 Tf 54 730 Td (After masking in Dummy Data mode, the visible text may look like:) Tj ET
+BT /F1 11 Tf 54 706 Td (`Customer John Carter lives in Berlin and uses contact@example.net`) Tj ET
+BT /F1 11 Tf 54 682 Td (The visible output contains stand-in values, while the app still keeps the) Tj ET
+BT /F1 11 Tf 54 666 Td (internal mapping needed for restore.) Tj ET
+BT /F2 11 Tf 54 642 Td (Example: restoring the AI assistant reply) Tj ET
+BT /F1 11 Tf 54 618 Td (Masked or dummy-masked text is sent to the AI assistant. The AI answer is) Tj ET
+BT /F1 11 Tf 54 602 Td (then pasted into the right pane.) Tj ET
+BT /F1 11 Tf 54 578 Td (For example, pasted reply:) Tj ET
+BT /F1 11 Tf 54 554 Td (`Please email [[mAIsk:EMAIL_001]] and confirm the update with) Tj ET
+BT /F1 11 Tf 54 538 Td ([[mAIsk:NAME_001]].`) Tj ET
+BT /F1 11 Tf 54 514 Td (After Restore:) Tj ET
+BT /F1 11 Tf 54 490 Td (`Please email alice@example.com and confirm the update with Alice.`) Tj ET
+BT /F2 11 Tf 54 466 Td (Example: updating categories) Tj ET
+BT /F1 11 Tf 54 442 Td (To add or rename categories:) Tj ET
+BT /F1 11 Tf 54 418 Td (1. Open `Settings` -> `Edit categories`.) Tj ET
+BT /F1 11 Tf 54 402 Td (2. Click `Add` to create a custom category.) Tj ET
+BT /F1 11 Tf 54 386 Td (3. Enter a non-empty category name such as `PROJECT_CODE`.) Tj ET
+BT /F1 11 Tf 54 370 Td (4. Save the change.) Tj ET
+BT /F1 11 Tf 54 346 Td (If you later rename a category, use the same dialog. Blank names are) Tj ET
+BT /F1 11 Tf 54 330 Td (rejected before the dialog can close.) Tj ET
+BT /F1 11 Tf 54 306 Td (Typical use cases for custom categories:) Tj ET
+BT /F1 11 Tf 54 282 Td (- Internal project codes) Tj ET
+BT /F1 11 Tf 54 266 Td (- Department names) Tj ET
+BT /F1 11 Tf 54 250 Td (- Site identifiers) Tj ET
+BT /F1 11 Tf 54 234 Td (- Customer-specific labels) Tj ET
+BT /F2 11 Tf 54 210 Td (Example: editing custom dummy data) Tj ET
+BT /F1 11 Tf 54 186 Td (To define your own dummy values:) Tj ET
+BT /F1 11 Tf 54 162 Td (1. Open `Settings` -> `Dummy data masking` -> `Edit custom dummy data`.) Tj ET
+BT /F1 11 Tf 54 146 Td (2. Select a category.) Tj ET
+BT /F1 11 Tf 54 130 Td (3. Enter one dummy value per line.) Tj ET
+BT /F1 11 Tf 54 114 Td (4. Confirm the dialog.) Tj ET
+BT /F1 11 Tf 54 90 Td (Example custom dummy data for category `CITY`:) Tj ET
+BT /F1 9 Tf 501 38 Td (Page 7) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Length 2479 >>
+stream
+BT /F1 11 Tf 54 786 Td (- `Berlin`) Tj ET
+BT /F1 11 Tf 54 770 Td (- `Madrid`) Tj ET
+BT /F1 11 Tf 54 754 Td (- `Oslo`) Tj ET
+BT /F1 11 Tf 54 738 Td (- `Dublin`) Tj ET
+BT /F1 11 Tf 54 714 Td (If custom dummy data is selected but no values are available for a category,) Tj ET
+BT /F1 11 Tf 54 698 Td (mAIsk automatically uses built-in dummy values.) Tj ET
+BT /F2 11 Tf 54 674 Td (Example: switching dummy data source) Tj ET
+BT /F1 11 Tf 54 650 Td (To change the dummy data source:) Tj ET
+BT /F1 11 Tf 54 626 Td (1. Open `Settings` -> `Dummy data masking` -> `Dummy data masking type`.) Tj ET
+BT /F1 11 Tf 54 610 Td (2. Choose either:) Tj ET
+BT /F1 11 Tf 54 594 Td (- `Default built-in data`) Tj ET
+BT /F1 11 Tf 54 578 Td (- `Use custom dummy data`) Tj ET
+BT /F1 11 Tf 54 554 Td (The app shows an information message explaining that the change takes effect) Tj ET
+BT /F1 11 Tf 54 538 Td (when a new work session starts and when dummy data is selected as masking) Tj ET
+BT /F1 11 Tf 54 522 Td (mode.) Tj ET
+BT /F2 11 Tf 54 498 Td (Example: Find and mask) Tj ET
+BT /F1 11 Tf 54 474 Td (Suppose the text contains this repeated literal:) Tj ET
+BT /F1 11 Tf 54 450 Td (`Project Falcon will be reviewed. Project Falcon is internal.`) Tj ET
+BT /F1 11 Tf 54 426 Td (Open `Find and mask` and set:) Tj ET
+BT /F1 11 Tf 54 402 Td (- `Find what`: `Project Falcon`) Tj ET
+BT /F1 11 Tf 54 386 Td (- `Mask as`: `PROJECT_NAME`) Tj ET
+BT /F1 11 Tf 54 362 Td (Then choose whether to replace only the first occurrence or all occurrences.) Tj ET
+BT /F2 11 Tf 54 338 Td (Example: Manual Mask with Mask as) Tj ET
+BT /F1 11 Tf 54 314 Td (Select the text `Northwind Labs` in the left pane, then use `Mask as...` and) Tj ET
+BT /F1 11 Tf 54 298 Td (assign category `COMPANY`.) Tj ET
+BT /F1 11 Tf 54 274 Td (Depending on the selected mode:) Tj ET
+BT /F1 11 Tf 54 250 Td (- Single: only that occurrence is masked.) Tj ET
+BT /F1 11 Tf 54 234 Td (- Global: all exact occurrences in the current text are masked.) Tj ET
+BT /F2 11 Tf 54 210 Td (Example: community limit) Tj ET
+BT /F1 11 Tf 54 186 Td (In Community mode, one tab can contain up to 10 active placeholders.) Tj ET
+BT /F1 11 Tf 54 162 Td (If a tab already has 10 active placeholders:) Tj ET
+BT /F1 11 Tf 54 138 Td (- Auto Mask is blocked) Tj ET
+BT /F1 11 Tf 54 122 Td (- Assisted Masking is blocked) Tj ET
+BT /F1 11 Tf 54 106 Td (- Manual Mask is blocked) Tj ET
+BT /F1 11 Tf 54 90 Td (- Find and mask is blocked) Tj ET
+BT /F1 9 Tf 501 38 Td (Page 8) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Length 1890 >>
+stream
+BT /F1 11 Tf 54 786 Td (To continue, unmask the text in that tab or clear it. Another tab can still) Tj ET
+BT /F1 11 Tf 54 770 Td (use its own 10-placeholder allowance.) Tj ET
+BT /F2 11 Tf 54 746 Td (Example: clearing session mappings) Tj ET
+BT /F1 11 Tf 54 722 Td (If you try `Clear Session Mapping` while any tab still contains active) Tj ET
+BT /F1 11 Tf 54 706 Td (masked text, the app blocks the operation and warns you.) Tj ET
+BT /F1 11 Tf 54 682 Td (Required action:) Tj ET
+BT /F1 11 Tf 54 658 Td (1. Go to the affected tab.) Tj ET
+BT /F1 11 Tf 54 642 Td (2. Unmask the text or clear the pane.) Tj ET
+BT /F1 11 Tf 54 626 Td (3. Retry `Clear Session Mapping`.) Tj ET
+BT /F2 13 Tf 54 602 Td (11. Troubleshooting) Tj ET
+BT /F2 11 Tf 54 576 Td (Restore does not work) Tj ET
+BT /F1 11 Tf 54 552 Td (Check:) Tj ET
+BT /F1 11 Tf 54 528 Td (- The working text was masked in the current session.) Tj ET
+BT /F1 11 Tf 54 512 Td (- Session mappings still exist.) Tj ET
+BT /F1 11 Tf 54 496 Td (- You pasted the AI response into the right pane.) Tj ET
+BT /F1 11 Tf 54 480 Td (- You did not clear mappings before restoring.) Tj ET
+BT /F2 11 Tf 54 456 Td (A masking operation is blocked in Community mode) Tj ET
+BT /F1 11 Tf 54 432 Td (That tab has already reached the 10 active placeholder limit. Unmask or) Tj ET
+BT /F1 11 Tf 54 416 Td (clear text in that tab, then try again.) Tj ET
+BT /F2 11 Tf 54 392 Td (Clear Session Mapping is blocked) Tj ET
+BT /F1 11 Tf 54 368 Td (At least one tab still contains masked text. Unmask or clear the masked) Tj ET
+BT /F1 11 Tf 54 352 Td (content first.) Tj ET
+BT /F2 11 Tf 54 328 Td (Dummy values are not the ones you expected) Tj ET
+BT /F1 11 Tf 54 304 Td (The app defaults to built-in dummy data. If custom dummy data is selected) Tj ET
+BT /F1 11 Tf 54 288 Td (but empty or exhausted, built-in dummy values are used.) Tj ET
+BT /F1 9 Tf 501 38 Td (Page 9) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
+endobj
+15 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+16 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 7 0 R >>
+endobj
+17 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 8 0 R >>
+endobj
+18 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 9 0 R >>
+endobj
+19 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 10 0 R >>
+endobj
+20 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 11 0 R >>
+endobj
+21 0 obj
+<< /Type /Pages /Kids [12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R] /Count 9 >>
+endobj
+22 0 obj
+<< /Type /Catalog /Pages 21 0 R >>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000002789 00000 n 
+0000005455 00000 n 
+0000007702 00000 n 
+0000009912 00000 n 
+0000012145 00000 n 
+0000014778 00000 n 
+0000017316 00000 n 
+0000019848 00000 n 
+0000021791 00000 n 
+0000021929 00000 n 
+0000022067 00000 n 
+0000022205 00000 n 
+0000022343 00000 n 
+0000022481 00000 n 
+0000022619 00000 n 
+0000022757 00000 n 
+0000022896 00000 n 
+0000023035 00000 n 
+0000023150 00000 n 
+trailer
+<< /Size 23 /Root 22 0 R >>
+startxref
+23201
+%%EOF
